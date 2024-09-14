@@ -7,7 +7,7 @@
 ### ⚙️ 기본 사용법
 
 ```jsx
-import Inputfrom './components/Input';
+import Input from './components/Input';
 
 function App() {
   return (
@@ -57,7 +57,7 @@ function App() {
 
 <br>
 
-### 🔍 추가 기능
+### 🔍 세부 기능
 
 #### 1. 타입별 아이콘 적용
 - 타입을 지정하면 해당 타입에 맞는 이미지 아이콘을 적용합니다.

@@ -24,7 +24,7 @@ function App() {
 | label    | string                      | no       | 버튼에 표시될 텍스트                 |
 | width    | string                      | no       | 버튼의 너비                                                   |
 | height   | string                      | no       | 버튼의 높이                                                   |
-| bgColor  | "main" \| "sub" \| "transparent"   | no       | 버튼의 배경 색상 (default: "main")                           |
+| bgColor  | "main"(default) \| "sub" \| "transparent"   | no       | 버튼의 배경 색상 (default: "main")                           |
 | children | React.ReactNode             | no       | 버튼의 자식 요소 (텍스트 외에 다른 요소를 포함할 수 있음)     |
 | style    | React.CSSProperties         | no       | 버튼의 추가 스타일                                           |
 | onClick  | () => void                   | yes      | 버튼 클릭 시 호출되는 함수                                  |
@@ -75,7 +75,7 @@ function App() {
 
 <br>
 
-### 🔍 추가 기능
+### 🔍 세부 기능
 
 #### 1. 웹 접근성
 - `role` 속성이 `button`으로 명시되어 있습니다.

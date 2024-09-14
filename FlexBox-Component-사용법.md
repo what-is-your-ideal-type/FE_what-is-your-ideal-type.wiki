@@ -46,7 +46,7 @@ function App() {
 
 <br>
 
-### 🔍 추가 기능
+### 🔍 세부 기능
 
 #### 1. 보조 축 정렬
 - `align-items: center;`이 지정되어 있습니다.
